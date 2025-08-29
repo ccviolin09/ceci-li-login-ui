@@ -1,0 +1,70 @@
+body{
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4,#fbc2eb,#a18cd1);
+
+    font-size:xx-large;
+        margin:0;
+        height:100vh;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        border:0;
+        color:rgb(81, 77, 77);
+       
+    }
+    form{
+        display:flex;
+        flex-direction: column;
+        border:10px solid rgb(194, 140, 187);
+        padding-left:100px;
+        padding-right:100px;
+        padding-bottom:70px;
+        
+        
+        
+      
+    }
+.Username input{
+    font-size: large;
+    background:rgb(243, 240, 240);
+    padding:6px;
+    box-shadow: 5px 4px 15px rgba(0,0,0,0.2);
+    border-radius:5px;
+    margin-bottom:20px;
+    border:2px solid rgb(184, 109, 184)
+    
+    
+}
+.btn{
+    background:linear-gradient(90deg,#b74fcf,#b46ac7);
+    border:none;
+    cursor:pointer;
+    padding:10px 20px;
+    border-radius:5px;
+    font-style:normal;
+    font-family:Arial;
+    font-size: medium;
+   padding-left:50px;
+   padding-right:60px;
+ }
+
+h1 {
+    font-size: 60px;
+    font-family:Arial, Helvetica, sans-serif;
+    }
+P{
+    font-size: 15px;
+}
+
+.no-underline{
+    text-decoration:none;
+    color:rgb(81, 77, 77);
+    display:block;
+    margin:0;
+    margin-left:90px;
+    margin-top:-10;
+}
+    
+
+ 
+ 
+    
